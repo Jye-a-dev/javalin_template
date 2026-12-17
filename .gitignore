@@ -1,0 +1,39 @@
+# Environment
+.env
+.env.*
+!.env.example
+
+# Maven / Java
+target/
+target-ide/
+target-cli/
+*.jar
+*.war
+*.ear
+*.class
+*.log
+hs_err_pid*
+
+# Node / Husky
+node_modules/
+package-lock.json
+
+# IDE
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Additional build/env guards
+.env.local
+.env.*.local
+build/
+.gradle/
+.bsp/
+.sbt/
+!.env.example

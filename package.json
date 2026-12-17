@@ -1,0 +1,28 @@
+{
+  "name": "javalin-template",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Production-ready Javalin 7 + Java 21 REST API template",
+  "scripts": {
+    "dev": "node scripts/run.mjs dev",
+    "build": "node scripts/run.mjs build",
+    "start": "node scripts/run.mjs start",
+    "test": "node scripts/run.mjs test",
+    "type-check": "node scripts/run.mjs type-check",
+    "lint": "node scripts/run.mjs lint",
+    "format": "node scripts/run.mjs format",
+    "prepare": "node -e \"const fs=require('fs');const{execSync}=require('child_process');if(fs.existsSync('.git')){execSync('npx husky',{stdio:'inherit'})}\""
+  },
+  "lint-staged": {
+    "*.java": [
+      "node scripts/run.mjs format-check",
+      "node scripts/run.mjs checkstyle"
+    ]
+  },
+  "devDependencies": {
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
+    "husky": "^9.1.7",
+    "lint-staged": "^17.7.0"
+  }
+}
